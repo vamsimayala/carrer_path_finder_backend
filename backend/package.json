@@ -1,0 +1,21 @@
+{
+  "name": "skill-path-finder-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "skillPathFinderServer.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node skillPathFinderServer.js",
+    "seed": "node seed/skillPathDatabaseSeed.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "neo4j-driver": "^6.2.0"
+  }
+}
