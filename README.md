@@ -1,4 +1,4 @@
-# Skill Path Finder
+# Carrer Objective
 
 A full-stack application that helps users explore careers, required skills, skill gaps, learning roadmaps, recommendations, and skill resources.
 
